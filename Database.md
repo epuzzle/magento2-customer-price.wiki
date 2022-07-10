@@ -1,5 +1,5 @@
 # Database
-### jeysmook_customer_price table
+### epuzzle_customer_price table
 | Field  | Data Type | Description |
 | ------------- | ------------- | ------------- |
 | item_id  | smallint  | Item ID (primary key) |
