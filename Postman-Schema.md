@@ -1,3 +1,10 @@
+### Api params
+| Param  | Description |
+| ------------- | ------------- |
+| Bearer Token | See additional information about [webAPI of Magento 2](https://developer.adobe.com/commerce/webapi/get-started/) |
+| Base URI | Replace all http://m24ee.mg.loc/ to your domain |
+
+
 ```json
 {
   "info": {
@@ -38,7 +45,7 @@
           "variable": [
             {
               "key": "itemId",
-              "value": "8"
+              "value": "1"
             }
           ]
         }
@@ -62,7 +69,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"customerPrice\": {\n        \"product_id\": 1,\n        \"customer_id\": 201,\n        \"price\": 2,\n        \"qty\": 2,\n        \"website_id\": 1\n    }\n}",
+          "raw": "{\n    \"customerPrice\": {\n        \"product_id\": 1,\n        \"customer_id\": 1,\n        \"price\": 2,\n        \"qty\": 2,\n        \"website_id\": 1\n    }\n}",
           "options": {
             "raw": {
               "language": "json"
